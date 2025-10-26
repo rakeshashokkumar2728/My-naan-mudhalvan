@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rakesh — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Rakesh</a>
+
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <button id="nav-toggle" aria-label="Toggle navigation" class="nav-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Hello — I'm <span class="accent">Rakesh</span>.</h1>
+          <p class="lead">Front-end developer &amp; designer building accessible, responsive web apps.</p>
+          <p>
+            <a class="btn" href="#projects">See my work</a>
+            <a class="btn ghost" href="#contact">Contact me</a>
+          </p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="avatar">R</div>
+          <p class="small">Available for freelance & full-time roles.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About</h2>
+      <p>
+        I'm Rakesh — I create delightful user experiences with clean code. I focus on responsive layouts,
+        accessibility, and performance. I enjoy turning complex problems into simple and elegant designs.
+      </p>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card" data-tech="html,css,js">
+          <h3>Portfolio Site</h3>
+          <p>Responsive portfolio built with HTML, CSS, and JavaScript.</p>
+          <div class="card-actions">
+            <a href="#" class="btn small" data-demo>Live demo</a>
+            <a href="#" class="btn small ghost" data-code>Source</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-tech="react,node">
+          <h3>Task Manager</h3>
+          <p>Single-page app with drag & drop and persistence.</p>
+          <div class="card-actions">
+            <a href="#" class="btn small" data-demo>Live demo</a>
+            <a href="#" class="btn small ghost" data-code>Source</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-tech="python,ml">
+          <h3>ML Explorer</h3>
+          <p>Data visualizer and quick model prototyping environment.</p>
+          <div class="card-actions">
+            <a href="#" class="btn small" data-demo>Live demo</a>
+            <a href="#" class="btn small ghost" data-code>Source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>HTML5 &amp; Semantics</li>
+        <li>Responsive CSS (Flexbox & Grid)</li>
+        <li>JavaScript (ES6+)</li>
+        <li>Accessibility (a11y)</li>
+        <li>Performance & SEO basics</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" required placeholder="Your name" />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com" />
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+        </div>
+
+        <div class="form-row">
+          <button class="btn" type="submit">Send</button>
+          <button class="btn ghost" type="reset">Reset</button>
+        </div>
+
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Rakesh — Built with care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
